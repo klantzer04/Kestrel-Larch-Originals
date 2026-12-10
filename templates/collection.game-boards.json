@@ -13,30 +13,56 @@
       "type": "main-collection-studio",
       "settings": {
         "eyebrow": "MADE FOR THE TABLE",
-        "intro": "Designed for the people who gather, play, and make memories together.",
-        "hero_image": "shopify://shop_images/KLO_Category_Game_Boards_01_Approved.png"
+        "intro": "Game boards made for gathering, with traditional layouts, meaningful personalization, detailed wood inlays, and one-of-a-kind custom games.",
+        "hero_image": "shopify://shop_images/KLO_Category_Game_Boards_01_Approved.png",
+        "gallery_eyebrow": "FIND YOUR STYLE",
+        "gallery_heading": "Choose your game board style.",
+        "gallery_intro": "Explore the kinds of wooden game boards we can create, from classic favorites to designs built around your own ideas.",
+        "empty_heading": "Make your next game a tradition.",
+        "empty_description": "Our game board collection is in development. Tell us about the game, board size, materials, and details you'd like to create."
       },
       "blocks": {
-        "example1": {
+        "type_traditional": {
           "type": "inspiration",
           "settings": {
-            "title": "Round board inspiration",
-            "caption": "A timeless shape for meaningful game nights.",
+            "title": "Traditional Games",
+            "caption": "",
+            "link": "/pages/custom-order#custom-quote-form",
             "image": "shopify://shop_images/KLO_Product_07_Round_Walnut_Cribbage_Board.png"
           }
         },
-        "example2": {
+        "type_personalized": {
           "type": "inspiration",
           "settings": {
-            "title": "Contrasting woodwork",
-            "caption": "Custom designs with natural character.",
+            "title": "Personalized Boards",
+            "caption": "",
+            "link": "/pages/custom-order#custom-quote-form",
+            "image": "shopify://shop_images/KLO_Category_Game_Boards_01_Approved.png"
+          }
+        },
+        "type_inlays": {
+          "type": "inspiration",
+          "settings": {
+            "title": "Wood Inlay Designs",
+            "caption": "",
+            "link": "/pages/custom-order#custom-quote-form",
             "image": "shopify://shop_images/KLO_Product_06_Two_Tone_Cribbage_Board.png"
+          }
+        },
+        "type_custom": {
+          "type": "inspiration",
+          "settings": {
+            "title": "Custom Game Layouts",
+            "caption": "",
+            "link": "/pages/custom-order#custom-quote-form"
           }
         }
       },
       "block_order": [
-        "example1",
-        "example2"
+        "type_traditional",
+        "type_personalized",
+        "type_inlays",
+        "type_custom"
       ]
     }
   },
