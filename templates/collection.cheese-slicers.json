@@ -27,7 +27,11 @@
             "caption": "",
             "link": "/pages/custom-order#custom-quote-form",
             "image": "shopify://shop_images/KLO_Product_10_Trout_Cheese_Slicer.png",
-            "price_label": "From $99"
+            "price_label": "From $99",
+            "spec_size": "Approx. 4.75 × 8 × 0.75 in reference size",
+            "spec_materials": "Walnut or curly maple hardwood",
+            "spec_included": "One cheese slicer with wire/arm hardware and simple name or initials.",
+            "spec_extras": "Wood inlays, elaborate lettering and size changes require a quote."
           }
         },
         "type_epoxy": {
@@ -36,7 +40,11 @@
             "title": "Epoxy",
             "caption": "",
             "link": "/pages/custom-order#custom-quote-form",
-            "price_label": "From $109"
+            "price_label": "From $109",
+            "spec_size": "Approx. 4.75 × 8 × 0.75 in reference size",
+            "spec_materials": "Hardwood with one epoxy accent color",
+            "spec_included": "One slicer with wire/arm hardware and a small, flush epoxy design.",
+            "spec_extras": "Multi-color artwork or extensive epoxy coverage costs extra."
           }
         },
         "type_custom": {
@@ -47,7 +55,11 @@
             "link": "/pages/custom-order#custom-quote-form",
             "image": "shopify://shop_images/KLO_Product_08_Mountain_Cheese_Slicer.png",
             "price_label": "From $129",
-            "price_note": "Quote required"
+            "price_note": "Quote required",
+            "spec_size": "Approx. 4.75 × 8 × 0.75 in, unless quoted otherwise",
+            "spec_materials": "Hardwood with a selected wood inlay or epoxy design",
+            "spec_included": "One slicer with hardware and a design scope reviewed before production.",
+            "spec_extras": "From-price is indicative; original artwork and intricate CNC details require a quote."
           }
         },
         "type_monograms": {
@@ -57,7 +69,11 @@
             "caption": "",
             "link": "/pages/custom-order#custom-quote-form",
             "image": "shopify://shop_images/KLO_Product_11_Monogram_M_Cheese_Slicer.png",
-            "price_label": "From $89"
+            "price_label": "From $89",
+            "spec_size": "Approx. 4.75 × 8 × 0.75 in reference size",
+            "spec_materials": "Walnut or curly maple hardwood",
+            "spec_included": "One cheese slicer with wire/arm hardware and one simple monogram.",
+            "spec_extras": "Wood-to-wood monogram inlays or detailed artwork require a quote."
           }
         }
       },

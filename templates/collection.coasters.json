@@ -29,7 +29,11 @@
             "caption": "",
             "link": "/pages/custom-order#custom-quote-form",
             "image": "shopify://shop_images/KLO_Product_12_Coaster_Set.png",
-            "price_label": "From $49"
+            "price_label": "From $49",
+            "spec_size": "Proposed 4 in diameter or 4 × 4 in; set of 4",
+            "spec_materials": "Walnut or maple hardwood",
+            "spec_included": "Four matching coasters with a simple shared name or short message.",
+            "spec_extras": "Special shapes, individual artwork and alternate set quantities are quoted."
           }
         },
         "type_monogram": {
@@ -38,7 +42,11 @@
             "title": "Monograms",
             "caption": "",
             "link": "/pages/custom-order#custom-quote-form",
-            "price_label": "From $55"
+            "price_label": "From $55",
+            "spec_size": "Proposed 4 in diameter or 4 × 4 in; set of 4",
+            "spec_materials": "Walnut or maple hardwood",
+            "spec_included": "Four matching coasters with one simple monogram design.",
+            "spec_extras": "Detailed inlays, multiple different monograms and premium woods cost extra."
           }
         },
         "type_inlay": {
@@ -47,7 +55,11 @@
             "title": "Wood Inlays",
             "caption": "",
             "link": "/pages/custom-order#custom-quote-form",
-            "price_label": "From $79"
+            "price_label": "From $79",
+            "spec_size": "Proposed 4 in diameter or 4 × 4 in; set of 4",
+            "spec_materials": "Walnut and maple, or another contrasting hardwood pair",
+            "spec_included": "Four matching coasters with a single simple wood-inlay motif repeated.",
+            "spec_extras": "Intricate motifs or multiple inlay species require a quote."
           }
         },
         "type_custom": {
@@ -58,7 +70,11 @@
             "link": "/pages/custom-order#custom-quote-form",
             "image": "shopify://shop_images/KLO_Category_Coasters_01.png",
             "price_label": "From $89",
-            "price_note": "Quote required"
+            "price_note": "Quote required",
+            "spec_size": "Proposed 4 in diameter or 4 × 4 in; set of 4",
+            "spec_materials": "Hardwood and inlay or epoxy colors agreed per project",
+            "spec_included": "A custom set of four with approved design scope.",
+            "spec_extras": "From-price is indicative; special artwork or set sizes require a quote."
           }
         }
       },

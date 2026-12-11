@@ -29,7 +29,11 @@
             "caption": "",
             "link": "/pages/custom-order#custom-quote-form",
             "image": "shopify://shop_images/KLO_Product_13_Bottle_Openers_Approved.png",
-            "price_label": "From $29"
+            "price_label": "From $29",
+            "spec_size": "Sized to fit the approved opener hardware; measurements pending",
+            "spec_materials": "Walnut or maple hardwood",
+            "spec_included": "One wooden opener with metal opener and magnet on reverse, plus simple text.",
+            "spec_extras": "Special inlays and alternative hardware are not included."
           }
         },
         "type_monograms": {
@@ -38,7 +42,11 @@
             "title": "Monograms",
             "caption": "",
             "link": "/pages/custom-order#custom-quote-form",
-            "price_label": "From $29"
+            "price_label": "From $29",
+            "spec_size": "Sized to fit the approved opener hardware; measurements pending",
+            "spec_materials": "Walnut or maple hardwood",
+            "spec_included": "One opener with reverse-side hardware/magnet and a simple monogram.",
+            "spec_extras": "Wood-to-wood inlays or complex emblems require a quote."
           }
         },
         "type_wildlife": {
@@ -47,7 +55,11 @@
             "title": "Wildlife",
             "caption": "",
             "link": "/pages/custom-order#custom-quote-form",
-            "price_label": "From $35"
+            "price_label": "From $35",
+            "spec_size": "Sized to fit the approved opener hardware; measurements pending",
+            "spec_materials": "Walnut or maple hardwood",
+            "spec_included": "One opener with reverse-side hardware/magnet and a simple wildlife silhouette.",
+            "spec_extras": "Custom wildlife drawings or tiny detailed inlays require a quote."
           }
         },
         "type_custom": {
@@ -58,7 +70,11 @@
             "link": "/pages/custom-order#custom-quote-form",
             "image": "shopify://shop_images/KLO_Category_Bottle_Openers_01.png",
             "price_label": "From $45",
-            "price_note": "Quote required"
+            "price_note": "Quote required",
+            "spec_size": "Sized to fit the approved opener hardware; measurements pending",
+            "spec_materials": "Wood and design treatment selected for the project",
+            "spec_included": "One opener with reverse-side hardware/magnet and agreed custom artwork.",
+            "spec_extras": "From-price is indicative; detailed inlays and artwork are quoted."
           }
         }
       },

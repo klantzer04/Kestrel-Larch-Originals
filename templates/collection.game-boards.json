@@ -29,7 +29,11 @@
             "caption": "",
             "link": "/pages/custom-order#custom-quote-form",
             "image": "shopify://shop_images/KLO_Product_07_Round_Walnut_Cribbage_Board.png",
-            "price_label": "From $99"
+            "price_label": "From $99",
+            "spec_size": "Proposed compact board, about 12 × 12 in",
+            "spec_materials": "Walnut, maple or comparable hardwood",
+            "spec_included": "One board with a traditional game layout selected before production.",
+            "spec_extras": "Game pieces, peg count and exact board size depend on the game."
           }
         },
         "type_personalized": {
@@ -39,7 +43,11 @@
             "caption": "",
             "link": "/pages/custom-order#custom-quote-form",
             "image": "shopify://shop_images/KLO_Category_Game_Boards_01_Approved.png",
-            "price_label": "From $129"
+            "price_label": "From $129",
+            "spec_size": "Proposed compact board, about 12 × 12 in",
+            "spec_materials": "Walnut or maple hardwood",
+            "spec_included": "One standard game layout with a simple name, date or initials.",
+            "spec_extras": "Special layouts, extra components and larger sizes are quoted separately."
           }
         },
         "type_inlays": {
@@ -49,7 +57,11 @@
             "caption": "",
             "link": "/pages/custom-order#custom-quote-form",
             "image": "shopify://shop_images/KLO_Product_06_Two_Tone_Cribbage_Board.png",
-            "price_label": "From $169"
+            "price_label": "From $169",
+            "spec_size": "Proposed board up to about 12 × 16 in",
+            "spec_materials": "Two contrasting hardwoods",
+            "spec_included": "One standard game layout with one simple contrasting-wood inlay.",
+            "spec_extras": "Intricate inlays, additional pieces and alternative games require a quote."
           }
         },
         "type_custom": {
@@ -59,7 +71,11 @@
             "caption": "",
             "link": "/pages/custom-order#custom-quote-form",
             "price_label": "From $225",
-            "price_note": "Quote required"
+            "price_note": "Quote required",
+            "spec_size": "Quoted for the selected game and layout",
+            "spec_materials": "Wood, inlay and optional epoxy chosen for the project",
+            "spec_included": "A tailored game board scope based on rules, layout and desired accessories.",
+            "spec_extras": "From-price is indicative; game pieces, artwork and dimensions require a quote."
           }
         }
       },

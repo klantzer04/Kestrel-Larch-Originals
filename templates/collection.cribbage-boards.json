@@ -29,7 +29,11 @@
             "caption": "",
             "image": "shopify://shop_images/KLO_Product_05_Personalized_Walnut_Cribbage_Board.png",
             "link": "/pages/custom-order#custom-quote-form",
-            "price_label": "From $119"
+            "price_label": "From $119",
+            "spec_size": "Proposed 18 × 6 in rectangular board",
+            "spec_materials": "Walnut or maple hardwood",
+            "spec_included": "One standard-track board with a simple name or initials; peg set proposed.",
+            "spec_extras": "Track count, pegs, card storage, thickness and hardware need final confirmation."
           }
         },
         "type_two_tone": {
@@ -39,7 +43,11 @@
             "caption": "",
             "image": "shopify://shop_images/KLO_Product_06_Two_Tone_Cribbage_Board.png",
             "link": "/pages/custom-order#custom-quote-form",
-            "price_label": "From $139"
+            "price_label": "From $139",
+            "spec_size": "Proposed 18 × 6 in rectangular board",
+            "spec_materials": "Two contrasting hardwood species",
+            "spec_included": "One cribbage board with a standard track and two-tone wood composition.",
+            "spec_extras": "Peg set, storage, special track layouts and wood upgrades confirmed before launch."
           }
         },
         "type_specialty": {
@@ -49,7 +57,11 @@
             "caption": "",
             "image": "shopify://shop_images/KLO_Product_07_Round_Walnut_Cribbage_Board.png",
             "link": "/pages/custom-order#custom-quote-form",
-            "price_label": "From $149"
+            "price_label": "From $149",
+            "spec_size": "Proposed 13 in diameter for round style",
+            "spec_materials": "Walnut or a contrasting hardwood combination",
+            "spec_included": "One round or specialty-shaped cribbage board with a standard track.",
+            "spec_extras": "Thickness, peg count, card storage and non-round shapes are confirmed by quote."
           }
         },
         "type_custom": {
@@ -60,7 +72,11 @@
             "image": "shopify://shop_images/KLO_Category_Cribbage_Boards_01.png",
             "link": "/pages/custom-order#custom-quote-form",
             "price_label": "From $199",
-            "price_note": "Quote required"
+            "price_note": "Quote required",
+            "spec_size": "Quoted by board shape and playing layout",
+            "spec_materials": "Chosen hardwoods, optional inlay or epoxy",
+            "spec_included": "Custom layout and personalization scope agreed for one board.",
+            "spec_extras": "From-price is indicative; track design, accessories and artwork require a quote."
           }
         }
       },
