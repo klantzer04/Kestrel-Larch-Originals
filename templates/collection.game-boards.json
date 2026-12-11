@@ -28,7 +28,8 @@
             "title": "Traditional Games",
             "caption": "",
             "link": "/pages/custom-order#custom-quote-form",
-            "image": "shopify://shop_images/KLO_Product_07_Round_Walnut_Cribbage_Board.png"
+            "image": "shopify://shop_images/KLO_Product_07_Round_Walnut_Cribbage_Board.png",
+            "price_label": "From $99"
           }
         },
         "type_personalized": {
@@ -37,7 +38,8 @@
             "title": "Personalized Boards",
             "caption": "",
             "link": "/pages/custom-order#custom-quote-form",
-            "image": "shopify://shop_images/KLO_Category_Game_Boards_01_Approved.png"
+            "image": "shopify://shop_images/KLO_Category_Game_Boards_01_Approved.png",
+            "price_label": "From $129"
           }
         },
         "type_inlays": {
@@ -46,7 +48,8 @@
             "title": "Wood Inlay Designs",
             "caption": "",
             "link": "/pages/custom-order#custom-quote-form",
-            "image": "shopify://shop_images/KLO_Product_06_Two_Tone_Cribbage_Board.png"
+            "image": "shopify://shop_images/KLO_Product_06_Two_Tone_Cribbage_Board.png",
+            "price_label": "From $169"
           }
         },
         "type_custom": {
@@ -54,7 +57,9 @@
           "settings": {
             "title": "Custom Game Layouts",
             "caption": "",
-            "link": "/pages/custom-order#custom-quote-form"
+            "link": "/pages/custom-order#custom-quote-form",
+            "price_label": "From $225",
+            "price_note": "Quote required"
           }
         }
       },

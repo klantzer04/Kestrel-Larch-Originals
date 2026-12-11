@@ -28,7 +28,8 @@
             "title": "Personalized Sets",
             "caption": "",
             "link": "/pages/custom-order#custom-quote-form",
-            "image": "shopify://shop_images/KLO_Product_12_Coaster_Set.png"
+            "image": "shopify://shop_images/KLO_Product_12_Coaster_Set.png",
+            "price_label": "From $49"
           }
         },
         "type_monogram": {
@@ -36,7 +37,8 @@
           "settings": {
             "title": "Monograms",
             "caption": "",
-            "link": "/pages/custom-order#custom-quote-form"
+            "link": "/pages/custom-order#custom-quote-form",
+            "price_label": "From $55"
           }
         },
         "type_inlay": {
@@ -44,7 +46,8 @@
           "settings": {
             "title": "Wood Inlays",
             "caption": "",
-            "link": "/pages/custom-order#custom-quote-form"
+            "link": "/pages/custom-order#custom-quote-form",
+            "price_label": "From $79"
           }
         },
         "type_custom": {
@@ -53,7 +56,9 @@
             "title": "Custom Designs",
             "caption": "",
             "link": "/pages/custom-order#custom-quote-form",
-            "image": "shopify://shop_images/KLO_Category_Coasters_01.png"
+            "image": "shopify://shop_images/KLO_Category_Coasters_01.png",
+            "price_label": "From $89",
+            "price_note": "Quote required"
           }
         }
       },

@@ -26,7 +26,8 @@
             "title": "Personalized",
             "caption": "",
             "link": "/pages/custom-order#custom-quote-form",
-            "image": "shopify://shop_images/KLO_Product_10_Trout_Cheese_Slicer.png"
+            "image": "shopify://shop_images/KLO_Product_10_Trout_Cheese_Slicer.png",
+            "price_label": "From $99"
           }
         },
         "type_epoxy": {
@@ -34,7 +35,8 @@
           "settings": {
             "title": "Epoxy",
             "caption": "",
-            "link": "/pages/custom-order#custom-quote-form"
+            "link": "/pages/custom-order#custom-quote-form",
+            "price_label": "From $109"
           }
         },
         "type_custom": {
@@ -43,7 +45,9 @@
             "title": "Custom Designs",
             "caption": "",
             "link": "/pages/custom-order#custom-quote-form",
-            "image": "shopify://shop_images/KLO_Product_08_Mountain_Cheese_Slicer.png"
+            "image": "shopify://shop_images/KLO_Product_08_Mountain_Cheese_Slicer.png",
+            "price_label": "From $129",
+            "price_note": "Quote required"
           }
         },
         "type_monograms": {
@@ -52,7 +56,8 @@
             "title": "Monograms",
             "caption": "",
             "link": "/pages/custom-order#custom-quote-form",
-            "image": "shopify://shop_images/KLO_Product_11_Monogram_M_Cheese_Slicer.png"
+            "image": "shopify://shop_images/KLO_Product_11_Monogram_M_Cheese_Slicer.png",
+            "price_label": "From $89"
           }
         }
       },

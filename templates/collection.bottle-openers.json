@@ -28,7 +28,8 @@
             "title": "Personalized",
             "caption": "",
             "link": "/pages/custom-order#custom-quote-form",
-            "image": "shopify://shop_images/KLO_Product_13_Bottle_Openers_Approved.png"
+            "image": "shopify://shop_images/KLO_Product_13_Bottle_Openers_Approved.png",
+            "price_label": "From $29"
           }
         },
         "type_monograms": {
@@ -36,7 +37,8 @@
           "settings": {
             "title": "Monograms",
             "caption": "",
-            "link": "/pages/custom-order#custom-quote-form"
+            "link": "/pages/custom-order#custom-quote-form",
+            "price_label": "From $29"
           }
         },
         "type_wildlife": {
@@ -44,7 +46,8 @@
           "settings": {
             "title": "Wildlife",
             "caption": "",
-            "link": "/pages/custom-order#custom-quote-form"
+            "link": "/pages/custom-order#custom-quote-form",
+            "price_label": "From $35"
           }
         },
         "type_custom": {
@@ -53,7 +56,9 @@
             "title": "Custom Designs",
             "caption": "",
             "link": "/pages/custom-order#custom-quote-form",
-            "image": "shopify://shop_images/KLO_Category_Bottle_Openers_01.png"
+            "image": "shopify://shop_images/KLO_Category_Bottle_Openers_01.png",
+            "price_label": "From $45",
+            "price_note": "Quote required"
           }
         }
       },

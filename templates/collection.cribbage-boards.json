@@ -28,7 +28,8 @@
             "title": "Personalized",
             "caption": "",
             "image": "shopify://shop_images/KLO_Product_05_Personalized_Walnut_Cribbage_Board.png",
-            "link": "/pages/custom-order#custom-quote-form"
+            "link": "/pages/custom-order#custom-quote-form",
+            "price_label": "From $119"
           }
         },
         "type_two_tone": {
@@ -37,7 +38,8 @@
             "title": "Two-Tone Woodwork",
             "caption": "",
             "image": "shopify://shop_images/KLO_Product_06_Two_Tone_Cribbage_Board.png",
-            "link": "/pages/custom-order#custom-quote-form"
+            "link": "/pages/custom-order#custom-quote-form",
+            "price_label": "From $139"
           }
         },
         "type_specialty": {
@@ -46,7 +48,8 @@
             "title": "Round & Specialty",
             "caption": "",
             "image": "shopify://shop_images/KLO_Product_07_Round_Walnut_Cribbage_Board.png",
-            "link": "/pages/custom-order#custom-quote-form"
+            "link": "/pages/custom-order#custom-quote-form",
+            "price_label": "From $149"
           }
         },
         "type_custom": {
@@ -55,7 +58,9 @@
             "title": "Custom Designs",
             "caption": "",
             "image": "shopify://shop_images/KLO_Category_Cribbage_Boards_01.png",
-            "link": "/pages/custom-order#custom-quote-form"
+            "link": "/pages/custom-order#custom-quote-form",
+            "price_label": "From $199",
+            "price_note": "Quote required"
           }
         }
       },

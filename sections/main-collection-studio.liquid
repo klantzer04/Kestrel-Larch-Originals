@@ -40,6 +40,12 @@
             </div>
             <h3>{{ block.settings.title | escape }}{% if block.settings.link != blank %}<span class="studio-inspiration-arrow" aria-hidden="true">↗</span>{% endif %}</h3>
             {% if block.settings.caption != blank %}<p>{{ block.settings.caption | escape }}</p>{% endif %}
+            {% if block.settings.price_label != blank %}
+              <div class="studio-style-pricing">
+                <span class="studio-style-price">{{ block.settings.price_label | escape }}</span>
+                {% if block.settings.price_note != blank %}<span class="studio-style-pricing-note">{{ block.settings.price_note | escape }}</span>{% endif %}
+              </div>
+            {% endif %}
             {% if block.settings.link != blank %}</a>{% endif %}
           </article>
         {% endfor %}
@@ -92,7 +98,9 @@
   {"type":"image_picker","id":"image","label":"Approved product photo"},
   {"type":"text","id":"title","label":"Design title"},
   {"type":"textarea","id":"caption","label":"Short description"},
-  {"type":"url","id":"link","label":"Optional design type link"}]}],
+  {"type":"url","id":"link","label":"Optional design type link"},
+  {"type":"text","id":"price_label","label":"Starting price label"},
+  {"type":"text","id":"price_note","label":"Optional pricing note (e.g. quote required)"}]}],
  "max_blocks":12,
  "presets":[{"name":"Floating Studio"}]
 }

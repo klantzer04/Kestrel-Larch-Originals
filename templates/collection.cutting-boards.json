@@ -28,7 +28,8 @@
             "title": "Personalized",
             "caption": "",
             "image": "shopify://shop_images/KLO_Product_01_Personalized_End_Grain_Board.png",
-            "link": "/pages/custom-order#custom-quote-form"
+            "link": "/pages/custom-order#custom-quote-form",
+            "price_label": "From $229"
           }
         },
         "type_inlays": {
@@ -37,7 +38,8 @@
             "title": "Wood Inlays",
             "caption": "",
             "image": "shopify://shop_images/KLO_Product_02_Mountain_Cutting_Board.png",
-            "link": "/pages/custom-order#custom-quote-form"
+            "link": "/pages/custom-order#custom-quote-form",
+            "price_label": "From $299"
           }
         },
         "type_epoxy": {
@@ -46,7 +48,8 @@
             "title": "Epoxy Designs",
             "caption": "",
             "image": "shopify://shop_images/KLO_Product_03_Walnut_White_Epoxy_Cutting_Board.png",
-            "link": "/pages/custom-order#custom-quote-form"
+            "link": "/pages/custom-order#custom-quote-form",
+            "price_label": "From $249"
           }
         },
         "type_custom": {
@@ -55,7 +58,9 @@
             "title": "Custom Designs",
             "caption": "",
             "image": "shopify://shop_images/KLO_Product_04_Wildlife_Cutting_Board.png",
-            "link": "/pages/custom-order#custom-quote-form"
+            "link": "/pages/custom-order#custom-quote-form",
+            "price_label": "From $349",
+            "price_note": "Quote required"
           }
         }
       },
