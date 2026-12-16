@@ -20,7 +20,7 @@
         "gallery_intro": "Browse the kinds of cutting boards we can make. Every style can be tailored to your project.",
         "empty_heading": "A board made for your kitchen.",
         "empty_description": "Our online collection is being prepared. Share your idea, favorite wood species, or personalization request to discuss a custom board.",
-        "spec_disclaimer": "Starting configurations marked “Proposed” are still being finalized. Custom options are quoted separately; shipping and taxes are extra."
+        "spec_disclaimer": "Prices apply to the listed starting configurations. Custom designs require an approved quote before production; shipping and taxes are extra."
       },
       "blocks": {
         "type_personalized": {
@@ -74,10 +74,10 @@
             "link": "/pages/custom-order#custom-quote-form",
             "price_label": "From $349",
             "price_note": "Quote required",
-            "spec_size": "Quoted to suit the requested board",
-            "spec_materials": "Hardwood, wood inlay and/or epoxy as selected",
-            "spec_included": "A tailored board specification and design scope agreed before production.",
-            "spec_extras": "From-price is indicative; final dimensions, artwork and materials require a quote."
+            "spec_size": "Starting configuration: 12 × 16 in; finished thickness ⅞–1 in",
+            "spec_materials": "Walnut or maple end-grain hardwood with one contrasting wood-to-wood inlay OR one flush, solid-color epoxy design.",
+            "spec_included": "One moderately detailed original CNC design, basic artwork preparation and design approval, and a food-contact-safe oil/wax finish.",
+            "spec_extras": "A custom quote is required. Multiple inlays, intricate artwork, premium woods, and larger sizes are priced separately."
           }
         }
       },
