@@ -59,10 +59,10 @@
             "image": "shopify://shop_images/KLO_Product_03_Walnut_White_Epoxy_Cutting_Board.png",
             "link": "/pages/custom-order#custom-quote-form",
             "price_label": "From $249",
-            "spec_size": "Proposed 12 × 16 in; ⅞–1 in thick",
-            "spec_materials": "Hardwood end grain with one epoxy accent color",
-            "spec_included": "One board with a small, flush single-color epoxy name or motif.",
-            "spec_extras": "Large river pours, multi-color designs and complex artwork are quoted separately."
+            "spec_size": "12 × 16 in; finished thickness ⅞–1 in",
+            "spec_materials": "Walnut or maple end-grain hardwood with one solid-color epoxy accent, flush with the surface.",
+            "spec_included": "One end-grain board with a small epoxy-filled name, initials, or simple motif and a food-contact-safe oil/wax finish.",
+            "spec_extras": "Multiple epoxy colors, large pours, complex artwork, premium woods, or larger sizes are quoted separately."
           }
         },
         "type_custom": {
