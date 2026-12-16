@@ -45,10 +45,10 @@
             "image": "shopify://shop_images/KLO_Product_02_Mountain_Cutting_Board.png",
             "link": "/pages/custom-order#custom-quote-form",
             "price_label": "From $299",
-            "spec_size": "Proposed 12 × 16 in; ⅞–1 in thick",
-            "spec_materials": "Walnut base with a contrasting maple inlay, or reverse",
-            "spec_included": "One board with one simple CNC-friendly wood-inlay motif and a finished surface.",
-            "spec_extras": "Multiple motifs, intricate artwork or premium hardwoods require a revised quote."
+            "spec_size": "12 × 16 in; finished thickness ⅞–1 in",
+            "spec_materials": "Walnut or maple end-grain hardwood with a contrasting walnut or maple wood inlay.",
+            "spec_included": "One end-grain cutting board with one simple CNC wood-to-wood inlay design and a food-contact-safe oil/wax finish.",
+            "spec_extras": "Multiple inlays, intricate artwork, premium hardwoods, epoxy and larger sizes are quoted separately."
           }
         },
         "type_epoxy": {
