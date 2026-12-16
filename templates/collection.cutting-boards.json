@@ -19,7 +19,8 @@
         "gallery_heading": "Choose your cutting board style.",
         "gallery_intro": "Browse the kinds of cutting boards we can make. Every style can be tailored to your project.",
         "empty_heading": "A board made for your kitchen.",
-        "empty_description": "Our online collection is being prepared. Share your idea, favorite wood species, or personalization request to discuss a custom board."
+        "empty_description": "Our online collection is being prepared. Share your idea, favorite wood species, or personalization request to discuss a custom board.",
+        "spec_disclaimer": "Starting configurations marked “Proposed” are still being finalized. Custom options are quoted separately; shipping and taxes are extra."
       },
       "blocks": {
         "type_personalized": {
@@ -30,10 +31,10 @@
             "image": "shopify://shop_images/KLO_Product_01_Personalized_End_Grain_Board.png",
             "link": "/pages/custom-order#custom-quote-form",
             "price_label": "From $229",
-            "spec_size": "Proposed 12 × 16 in; ⅞–1 in thick",
+            "spec_size": "12 × 16 in; finished thickness ⅞–1 in",
             "spec_materials": "Walnut or maple end-grain hardwood",
-            "spec_included": "One board with a simple name or initials and smooth edges; finish to be confirmed.",
-            "spec_extras": "Contrasting inlay, extra artwork, unusual wood or larger sizes are separate quotes."
+            "spec_included": "One hardwood end-grain board, one simple CNC-engraved name or initials, lightly rounded and smoothed edges, and a food-contact-safe oil/wax finish.",
+            "spec_extras": "Wood-to-wood inlays, epoxy, detailed artwork, premium wood choices, and larger sizes are quoted separately."
           }
         },
         "type_inlays": {
