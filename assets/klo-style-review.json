@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "collection_style_reviews": {
+    "game-boards/type_traditional": {
+      "status": "approved",
+      "style_number": 9,
+      "approved_date": "2026-12-16",
+      "title": "Traditional TUK Board",
+      "source_template": "templates/collection.game-boards.json",
+      "block_id": "type_traditional",
+      "photo_status": "replacement_needed_before_launch",
+      "current_photo": "shopify://shop_images/KLO_Product_07_Round_Walnut_Cribbage_Board.png",
+      "photo_note": "Current photo depicts a round walnut cribbage board rather than the approved 20-inch octagonal TUK board.",
+      "production_check": "Verify final CNC playing-hole spacing and numbering before manufacturing."
+    }
+  }
+}
