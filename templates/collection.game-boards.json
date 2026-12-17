@@ -39,15 +39,15 @@
         "type_personalized": {
           "type": "inspiration",
           "settings": {
-            "title": "Personalized Boards",
+            "title": "Personalized TUK Board",
             "caption": "",
             "link": "/pages/custom-order#custom-quote-form",
             "image": "shopify://shop_images/KLO_Category_Game_Boards_01_Approved.png",
-            "price_label": "From $129",
-            "spec_size": "Proposed compact board, about 12 × 12 in",
-            "spec_materials": "Walnut or maple hardwood",
-            "spec_included": "One standard game layout with a simple name, date or initials.",
-            "spec_extras": "Special layouts, extra components and larger sizes are quoted separately."
+            "price_label": "Pricing to be confirmed",
+            "spec_size": "Regular octagon, 20 in across opposite parallel flats; ½ in finished thickness; ⅛ in roundover on exposed perimeter edges (same as the approved Traditional TUK Board).",
+            "spec_materials": "Maple or walnut hardwood, with black epoxy-filled start/home labels on maple and white on walnut. Starting personalized-board prices to be confirmed; the approved Traditional TUK Board is $240 maple or $265 walnut.",
+            "spec_included": "Personalized version of the approved four-player TUK Board, including standard CNC-drilled playing holes with starting and home positions; one simple engraved name, date, or initials; 16 natural hardwood pegs (four each maple, walnut, Padauk, Purpleheart); one deck of cards; satin protective clear finish; and four low-profile non-slip rubber feet. Exact CNC hole spacing and numbering will be verified before production.",
+            "spec_extras": "Price for the personalized upgrade is not yet approved. Optional separate wooden storage box for deck and pegs: +$35. Complex artwork, wood inlays, special layouts, and other upgrades priced separately."
           }
         },
         "type_inlays": {
