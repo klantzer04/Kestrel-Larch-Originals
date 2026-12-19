@@ -12,6 +12,22 @@
       "current_photo": "shopify://shop_images/KLO_Product_07_Round_Walnut_Cribbage_Board.png",
       "photo_note": "Current photo depicts a round walnut cribbage board rather than the approved 20-inch octagonal TUK board.",
       "production_check": "Verify final CNC playing-hole spacing and numbering before manufacturing."
+    },
+    "game-boards/type_personalized": {
+      "status": "approved",
+      "style_number": 10,
+      "approved_date": "2026-12-18",
+      "title": "Personalized TUK Board",
+      "source_template": "templates/collection.game-boards.json",
+      "block_id": "type_personalized",
+      "price_maple": 290,
+      "price_walnut": 315,
+      "custom_epoxy_color_surcharge": 20,
+      "optional_storage_box_surcharge": 35,
+      "included_design_revision_rounds": 2,
+      "additional_revision_policy": "Quote individually based on complexity and obtain customer approval before work begins",
+      "photo_status": "verify_style_photo_matches_personalized_TUK_before_launch",
+      "production_check": "Verify standard four-player playing-hole spacing and numbering prior to manufacturing"
     }
   }
 }
