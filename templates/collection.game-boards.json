@@ -67,15 +67,15 @@
         "type_custom": {
           "type": "inspiration",
           "settings": {
-            "title": "Custom Game Layouts",
+            "title": "Custom Game Boards",
             "caption": "",
             "link": "/pages/custom-order#custom-quote-form",
-            "price_label": "From $225",
-            "price_note": "Quote required",
-            "spec_size": "Quoted for the selected game and layout",
-            "spec_materials": "Wood, inlay and optional epoxy chosen for the project",
-            "spec_included": "A tailored game board scope based on rules, layout and desired accessories.",
-            "spec_extras": "From-price is indicative; game pieces, artwork and dimensions require a quote."
+            "price_label": "Custom Quote Required",
+            "price_note": "Project-specific pricing",
+            "spec_size": "Shape, dimensions, and thickness determined per custom project and specified in the quote.",
+            "spec_materials": "Hardwood species, contrasting wood inlays, epoxy details, and special components selected according to each project.",
+            "spec_included": "Custom-designed versions of existing games and original customer-designed games. The board, playing layout, artwork, materials, and included accessories are individually scoped with the customer before pricing.",
+            "spec_extras": "Custom Quote Required: no fixed starting price. Each project is quoted based on complexity, board size, materials, design work, playing pieces, and accessories. Production begins after the customer approves scope and price. The level of assistance with developing original-game rules and layouts is still to be confirmed."
           }
         }
       },
