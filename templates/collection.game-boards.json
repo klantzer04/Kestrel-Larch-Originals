@@ -53,15 +53,15 @@
         "type_inlays": {
           "type": "inspiration",
           "settings": {
-            "title": "Wood Inlay Designs",
+            "title": "Wood Inlay Game Board",
             "caption": "",
             "link": "/pages/custom-order#custom-quote-form",
             "image": "shopify://shop_images/KLO_Product_06_Two_Tone_Cribbage_Board.png",
-            "price_label": "From $169",
-            "spec_size": "Proposed board up to about 12 × 16 in",
-            "spec_materials": "Two contrasting hardwoods",
-            "spec_included": "One standard game layout with one simple contrasting-wood inlay.",
-            "spec_extras": "Intricate inlays, additional pieces and alternative games require a quote."
+            "price_label": "Pricing to be confirmed",
+            "spec_size": "Size and thickness to be confirmed after selecting the non-TUK game layout.",
+            "spec_materials": "Two contrasting hardwoods with CNC-cut wood-to-wood inlay; exact species to be confirmed after game selection.",
+            "spec_included": "One non-TUK game board with a standard game layout and a contrasting hardwood inlay design. Specific game, playing components, design, and finish to be confirmed one at a time.",
+            "spec_extras": "Game layout, dimensions, starting price, included accessories, and inlay complexity are not yet approved; specialty artwork and add-ons to be quoted separately."
           }
         },
         "type_custom": {
