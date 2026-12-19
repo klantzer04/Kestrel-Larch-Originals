@@ -28,6 +28,17 @@
       "additional_revision_policy": "Quote individually based on complexity and obtain customer approval before work begins",
       "photo_status": "verify_style_photo_matches_personalized_TUK_before_launch",
       "production_check": "Verify standard four-player playing-hole spacing and numbering prior to manufacturing"
+    },
+    "game-boards/type_inlays": {
+      "status": "skipped_for_now",
+      "style_number": 11,
+      "title": "Wood Inlay Chess/Checkers Board",
+      "source_template": "templates/collection.game-boards.json",
+      "block_id": "type_inlays",
+      "draft_layout": "Standard 8 by 8 Chess/Checkers",
+      "remaining": "Confirm dimensions, wood species, design, accessories, and starting price",
+      "photo_status": "replace_mismatched_cribbage_board_photo_before_launch",
+      "note": "Style 11 intentionally skipped before final approval; no starting price approved."
     }
   }
 }

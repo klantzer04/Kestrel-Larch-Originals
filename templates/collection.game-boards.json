@@ -53,15 +53,15 @@
         "type_inlays": {
           "type": "inspiration",
           "settings": {
-            "title": "Wood Inlay Game Board",
+            "title": "Wood Inlay Chess/Checkers Board",
             "caption": "",
             "link": "/pages/custom-order#custom-quote-form",
             "image": "shopify://shop_images/KLO_Product_06_Two_Tone_Cribbage_Board.png",
             "price_label": "Pricing to be confirmed",
-            "spec_size": "Size and thickness to be confirmed after selecting the non-TUK game layout.",
-            "spec_materials": "Two contrasting hardwoods with CNC-cut wood-to-wood inlay; exact species to be confirmed after game selection.",
-            "spec_included": "One non-TUK game board with a standard game layout and a contrasting hardwood inlay design. Specific game, playing components, design, and finish to be confirmed one at a time.",
-            "spec_extras": "Game layout, dimensions, starting price, included accessories, and inlay complexity are not yet approved; specialty artwork and add-ons to be quoted separately."
+            "spec_size": "Standard 8 × 8 Chess/Checkers playing grid (64 equal squares); overall board dimensions and thickness to be confirmed.",
+            "spec_materials": "Contrasting natural hardwoods with CNC-cut wood-to-wood inlay; wood species and construction method to be confirmed.",
+            "spec_included": "One non-TUK chess/checkers board with a standard 8 × 8 playing layout of alternating contrasting hardwood squares. Playing pieces, board size, finish, and other included accessories are to be confirmed.",
+            "spec_extras": "Overall dimensions, thickness, starting price, included chess/checkers pieces, wood species, and inlay details remain to be approved. More intricate decorative inlays and additional features may require a separate quote."
           }
         },
         "type_custom": {
