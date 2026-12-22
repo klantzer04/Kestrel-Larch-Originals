@@ -39,6 +39,29 @@
       "remaining": "Confirm dimensions, wood species, design, accessories, and starting price",
       "photo_status": "replace_mismatched_cribbage_board_photo_before_launch",
       "note": "Style 11 intentionally skipped before final approval; no starting price approved."
+    },
+    "game-boards/type_custom": {
+      "status": "approved",
+      "style_number": 12,
+      "approved_date": "2026-12-22",
+      "title": "Custom Game Boards",
+      "source_template": "templates/collection.game-boards.json",
+      "block_id": "type_custom",
+      "pricing": "Custom Quote Required; no fixed starting price",
+      "scope": "Custom versions of existing games and original customer-designed games; customer supplies original game rules; digital proof approval required; individually scoped quotes, revisions, materials, pieces, deposits, production estimates, shipping, pickup, cancellation and returns; satin clear standard",
+      "photo_status": "verify_card_photo_before_launch"
+    },
+    "cheese-slicers/type_personalized": {
+      "status": "in_progress",
+      "style_number": 13,
+      "title": "Personalized Cheese Slicers",
+      "source_template": "templates/collection.cheese-slicers.json",
+      "block_id": "type_personalized",
+      "confirmed_standard_woods": [
+        "curly maple",
+        "walnut"
+      ],
+      "remaining": "Confirm dimensions, personalization design, hardware, price, and other details individually"
     }
   }
 }
